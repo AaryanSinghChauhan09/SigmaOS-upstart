@@ -1,6 +1,6 @@
 ---
 name: sigmaos-upstart-maintenance
-description: Maintain SigmaOS-upstart (system): SigmaOS integration for Upstart init system: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-upstart (system): SigmaOS integration for Upstart init system: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-upstart Maintenance & Parity Skill

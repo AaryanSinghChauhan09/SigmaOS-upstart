@@ -4,7 +4,7 @@ SigmaOS integration for Upstart init system: package management, config deployme
 
 ## Overview
 
-`SigmaOS-upstart` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-upstart` — SigmaOS integration for Upstart init system: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 

@@ -1,40 +1,20 @@
-# SigmaOS-upstart Component Wiki
+# SigmaOS-upstart
+
+SigmaOS integration for Upstart init system: package management, config deployment, and CLI helpers.
 
 ## Overview
-SigmaOS-upstart provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-upstart Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-upstart Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-upstart Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-upstart APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-upstart extensions**: Use composition patterns for extensions
+`SigmaOS-upstart` is a SigmaOS component repository. It follows the fleet-wide
+engineering principles: single responsibility, fail-fast errors, secure
+defaults, and SigmaOS identity only.
 
-## Architecture
-SigmaOS-upstart follows a SigmaOS-upstart pattern:
-- **SigmaOS-upstart Core**: Provides SigmaOS-upstart support, SigmaOS-upstart management, and SigmaOS-upstart tracking
-- **Management**: Supports SigmaOS-upstart management, SigmaOS-upstart configuration, and SigmaOS-upstart lifecycle
-- **Tracking**: Supports SigmaOS-upstart status, SigmaOS-upstart tracking, and SigmaOS-upstart lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-upstart configurations or unsupported SigmaOS-upstart types
+## Component Contract
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-upstart by given configuration
-- Register a SigmaOS-upstart by given name
-- Get SigmaOS-upstart status and SigmaOS-upstart availability
-- Track SigmaOS-upstart management and SigmaOS-upstart tracking
-- Error types for SigmaOS-upstart failure scenarios or unsupported SigmaOS-upstart types
+See `COMPONENT.toml` for the machine-readable contract (`provides`,
+`depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
+See `STATUS.md` for current state and next steps.
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-upstart configuration
-2. **Act**: Execute the code under test (SigmaOS-upstart init, SigmaOS-upstart management)
-3. **Assert**: Verify the expected SigmaOS-upstart results
+## See Also
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-upstart initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-upstart failure scenarios
-- Unit tests provided for SigmaOS-upstart management and configuration
-- Integration tests for full SigmaOS-upstart system with actual SigmaOS-upstart integration
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
+- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet tooling and registry source

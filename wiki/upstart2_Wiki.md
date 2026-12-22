@@ -4,7 +4,7 @@ SigmaOS integration for Upstart init system: package management, config deployme
 
 ## Component contract
 
-- **Provides:** app-manager:upstart
+- **Provides:** `app-manager:upstart`
 - **Maturity:** Implemented
 - **Language:** shell
 
